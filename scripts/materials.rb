@@ -6,7 +6,7 @@ require 'date'
 
 module Materials
   ROOT = Pathname.new(__dir__).parent
-  KINDS = ['Seminar slides', 'Poster', 'Lecture notes', 'Research paper', 'Application material'].freeze
+  KINDS = ['Seminar slides', 'Project slides', 'Poster', 'Lecture notes', 'Research paper', 'Application material'].freeze
 
   def self.event_date!(value, year:)
     unless value.is_a?(String) && value.match?(/\A\d{4}-\d{2}-\d{2}\z/) && Date.iso8601(value).year == year

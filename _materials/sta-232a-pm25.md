@@ -2,7 +2,7 @@
 title: Estimating PM2.5 at a New Station with Few Observations
 kind: Project slides
 year: 2026
-venue: UC Davis
+venue: University of California, Davis
 event_date: '2026-12-03'
 pdf_url: "/assets/materials/sta-232a-pm25.pdf"
 thumbnail: "/assets/thumbnails/sta-232a-pm25.jpg"
